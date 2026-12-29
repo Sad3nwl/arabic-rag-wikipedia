@@ -28,7 +28,6 @@ Built with **LangChain**, **Chroma**, **Streamlit**, local **Hugging Face embedd
 - [Configuration](#configuration)
 - [Troubleshooting](#troubleshooting)
 - [Author](#author)
-
 ## Features
 - Fetches Arabic Wikipedia articles by topic
 - Splits articles into overlapping chunks that respect paragraph and sentence boundaries
