@@ -1,17 +1,19 @@
-<h1 align="left">Arabic RAG over Wikipedia</h1>
 <p align="center">
-  Ask questions about Arabic Wikipedia articles and get answers grounded in the source text, with a link to every article used.
+  <img src="./assets/hero.svg" alt="Arabic RAG over Wikipedia banner" width="100%" />
 </p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Chroma-FF6446?style=for-the-badge" alt="Chroma" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img 
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
-  <img src="https://img.shields.io/badge/Wikipedia-000000?style=for-the-badge&logo=wikipedia&logoColor=white" alt="Wikipedia" />
+  Ask questions about Arabic Wikipedia articles and get answers grounded in the source text, with links to the articles used.
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-9b2730?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/LangChain-RAG-9b2730?style=for-the-badge" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Streamlit-App-9b2730?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Chroma-Vector%20DB-9b2730?style=for-the-badge" alt="Chroma" />
+  <img src="https://img.shields.io/badge/Groq-LLM-9b2730?style=for-the-badge" alt="Groq" />
+</p>
+
 A step-by-step **Retrieval-Augmented Generation (RAG)** app that fetches Arabic Wikipedia articles, chunks and embeds them, stores them in a Chroma vector database, and answers questions through a Streamlit chat interface. Every answer comes with links to the Wikipedia articles it was based on.
 Built with **LangChain**, **Chroma**, **Streamlit**, local **Hugging Face embeddings**, and an LLM served by **Groq** (free tier, no credit card).
 <!-- Add a screenshot of the app here:
@@ -57,16 +59,24 @@ Built with **LangChain**, **Chroma**, **Streamlit**, local **Hugging Face embedd
 5. **Retrieve:** embed the question and find the closest chunks.
 6. **Generate:** give the chunks and the question to the LLM and ask it to answer using only that context.
 ## Tech stack
-| | Technology | Role in the project |
-|---|---|---|
-| <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> | **Python** | Programming language |
-| <img src="https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> | **LangChain** | Orchestrates chunking, retrieval and the answer chain |
-| <img src="https://img.shields.io/badge/-Chroma-FF6446?style=flat-square" alt="Chroma" /> | **Chroma** | Local vector database |
-| <img src="https://img.shields.io/badge/-Sentence--Transformers-2F80ED?style=flat-square" alt="Sentence Transformers" /> | **Sentence Transformers** | Local multilingual embeddings (supports Arabic) |
-| <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> | **PyTorch** | Runs the embedding model |
-| <img src="https://img.shields.io/badge/-Groq-F55036?style=flat-square" alt="Groq" /> | **Groq** | Fast LLM inference (free tier) |
-| <img src="https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> | **Streamlit** | Chat interface |
-  <img src="https://img.shields.io/badge/Wikipedia-000000?style=for-the-badge&logo=wikipedia&logoColor=white" alt="Wikipedia" /> | **Wikipedia** package | Source of the articles |
+
+<p align="center">
+  <img src="./assets/libraries.svg" alt="Project libraries and technologies" width="100%" />
+</p>
+
+| Technology | Role in the project |
+|---|---|
+| **Python** | Main programming language |
+| **LangChain** | Orchestrates document processing, retrieval, and answer generation |
+| **ChromaDB** | Persistent local vector database |
+| **Sentence Transformers** | Creates local multilingual embeddings with Arabic support |
+| **Hugging Face** | Provides the embedding model integration |
+| **PyTorch** | Backend used by the sentence-transformers embedding model |
+| **Groq** | Hosts the LLM used to generate grounded answers |
+| **Streamlit** | Builds the interactive chat interface |
+| **Wikipedia** | Source of Arabic articles |
+| **Requests** | Handles HTTP requests to Wikipedia |
+| **python-dotenv** | Loads the Groq API key from the local `.env` file |
 
 ## Project structure
 
