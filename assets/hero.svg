@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c0d12"/><stop offset="1" stop-color="#241015"/></linearGradient><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8f171f"/><stop offset="1" stop-color="#d44d59"/></linearGradient></defs>
+<rect width="1200" height="310" rx="25" fill="url(#bg)"/><rect x="2" y="2" width="1196" height="306" rx="23" fill="none" stroke="#71333b" stroke-width="2"/>
+<circle cx="1000" cy="155" r="105" fill="url(#red)" opacity=".92"/><circle cx="1000" cy="155" r="86" fill="none" stroke="#efb4b5" opacity=".35"/>
+<g transform="translate(920 105)" fill="#0b0c11" stroke="#f2d8d5" stroke-width="4" stroke-linejoin="round">
+<path d="M18 54 L10 4 L54 30 Q80 18 106 30 L150 4 L142 57 Q158 82 150 111 Q132 145 80 145 Q28 145 10 111 Q2 82 18 54Z"/>
+<path d="M48 78 Q58 68 68 78 M92 78 Q102 68 112 78" fill="none" stroke="#f2d8d5" stroke-width="5" stroke-linecap="round"/>
+<path d="M76 91 L84 91 L80 97Z" fill="#e58b91" stroke="none"/><path d="M80 98 Q73 109 63 103 M80 98 Q87 109 97 103" fill="none" stroke="#f2d8d5" stroke-width="3" stroke-linecap="round"/>
+<path d="M44 96 L5 88 M44 106 L4 111 M116 96 L155 88 M116 106 L156 111" fill="none" stroke="#f2d8d5" stroke-width="2"/>
+</g>
+<g fill="#f5e9e7" font-family="Arial,sans-serif"><text x="62" y="93" font-size="17" letter-spacing="3" fill="#d99a9e">RETRIEVAL-AUGMENTED GENERATION</text><text x="58" y="157" font-size="47" font-weight="700">ARABIC RAG</text><text x="62" y="199" font-size="27" fill="#e9b5b6">OVER WIKIPEDIA</text><text x="62" y="244" font-size="17" fill="#d8c6c5">Ask in Arabic · Retrieve trusted sources · Get grounded answers</text></g>
+<path d="M62 111 H430" stroke="#b6323c" stroke-width="3"/><path d="M62 265 H500" stroke="#71333b" stroke-width="2"/>
+<g fill="none" stroke="#e6a7aa" stroke-width="2" opacity=".85"><path d="M820 44 l7 17 18 1 -14 12 4 18 -15 -10 -15 10 4 -18 -14 -12 18 -1Z"/><path d="M1120 55 l5 12 13 1 -10 8 3 13 -11 -7 -11 7 3 -13 -10 -8 13 -1Z"/></g>
+</svg>
